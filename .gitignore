@@ -1,6 +1,4 @@
+.env
 venv/
-.env
 __pycache__/
-*.pyc
-temp/
-.env
+chroma_db*/
